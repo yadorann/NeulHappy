@@ -35,3 +35,4 @@ EOF
 akan serve-backend dujjoncoo
 # or akan serve-frontend dujjoncoo, etc
 ```
+initialized by Akan
